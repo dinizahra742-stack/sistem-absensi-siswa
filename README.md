@@ -45,5 +45,3 @@ Program ini dirancang untuk membantu pengguna dalam mencatat, mengelola, mencari
 
 ## Tujuan Project
 Project ini dibuat untuk menerapkan konsep dasar pemrograman, penggunaan struktur data array, serta penerapan algoritma searching dan sorting dalam sebuah program pengelolaan absensi siswa.
-
-**Tugas Besar Algoritma Pemrograman | Telkom University | 2026**
